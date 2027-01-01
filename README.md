@@ -50,6 +50,8 @@ This package is maintained under the [Semantic Versioning](https://semver.org) g
 
 This package is distributed in the hope that it will be useful, but without any warranty; without even the implied warranty of merchantability or fitness for a particular purpose.
 
+_no-ai-badge_ is provided under the terms of the [MIT license](https://opensource.org/license/mit)
+
 ## Author
 
 [Marc S. Brooks](https://github.com/nuxy)
